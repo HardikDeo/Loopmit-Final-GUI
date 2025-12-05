@@ -3,12 +3,12 @@
 import { useState } from 'react';
 import { useESP } from '@/context/ESPContext';
 import EmergencyControls from '@/components/controls/EmergencyControls';
-import RelayControlBoard from '@/components/RelayControlBoard';
-import GapHeightDisplay from '@/components/gap_height_display';
-import OrientationDisplay from '@/components/orientation_display';
-import AccelerationDisplay from '@/components/acceleration_display';
-import CalibrationDisplay from '@/components/calibration_display';
-import VoltageDisplay from '@/components/voltage_display';
+import RelayControlBoard from '@/components/controls/RelayControlBoard';
+import GapHeightDisplay from '@/components/displays/GapHeightDisplay';
+import OrientationDisplay from '@/components/displays/OrientationDisplay';
+import AccelerationDisplay from '@/components/displays/AccelerationDisplay';
+import CalibrationDisplay from '@/components/displays/CalibrationDisplay';
+import VoltageDisplay from '@/components/displays/VoltageDisplay';
 import TemperatureDisplay from '@/components/displays/TemperatureDisplay';
 import PressureDisplay from '@/components/displays/PressureDisplay';
 import { Zap, Activity, Wifi, WifiOff, Circle } from 'lucide-react';
